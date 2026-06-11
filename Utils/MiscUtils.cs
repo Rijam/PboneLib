@@ -39,7 +39,7 @@ namespace PboneLib.Utils
         {
             for (int i = 0; i < Main.maxNPCs; i++)
             {
-                if (Main.npc[i].active && (Main.npc[i].boss || NPCID.Sets.ShouldBeCountedAsBoss[Main.npc[i].type]))
+                if (Main.npc[i].active && (Main.npc[i].boss || NPCID.Sets.ShouldBeCountedAsBossForBestiary[Main.npc[i].type]))
                 {
                     return true;
                 }

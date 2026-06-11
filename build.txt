@@ -1,6 +1,6 @@
 displayName = pbone Lib
 author = pbone
-version = 0.1.9
+version = 0.1.10
 homepage = https://github.com/Pbone3/PboneLib
 dllReferences = Tomlet
 includeSource = true

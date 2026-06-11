@@ -132,7 +132,7 @@ namespace PboneLib.Content
             return true;
         }
 
-        public override float GetStringLength(DynamicSpriteFont font) => 32f * Scale * 0.65f;
+        // public override float GetStringLength(DynamicSpriteFont font) => 32f * Scale * 0.65f;
     }
 
 }
